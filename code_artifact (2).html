@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مزدانة | مجوهرات وإكسسوارات نسائية فاخرة</title>
+    
+    <!-- Google Fonts: Amiri للخط العربي الكلاسيكي الفاخر & Tajawal للنصوص العصرية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            300: '#f3e5ab',
+                            400: '#e6c86e',
+                            500: '#d4af37',
+                            600: '#b59224',
+                        },
+                        ivory: '#fdfbf7',
+                    },
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تنسيقات مخصصة لإضافة لمسة الفخامة والنعومة */
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #fdfbf7;
+            color: #1e293b;
+            overflow-x: hidden;
+        }
+
+        .font-luxury {
+            font-family: 'Amiri', serif;
+        }
+
+        /* شريط تمرير أنيق */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fdfbf7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #064e3b;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #047857;
+        }
+
+        /* تأثير زجاجي للقائمة العلوية */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        /* نقش هندسي خفيف للخلفية الزمردية */
+        .emerald-pattern {
+            background-color: #022c22;
+            background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px),
+                              radial-gradient(rgba(4, 120, 87, 0.2) 1px, #022c22 1px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+
+        /* تدرج ذهبي للنصوص */
+        .gold-shimmer {
+            background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #b59224 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* حركات البطاقات والصور */
+        .product-card:hover .product-img-primary {
+            opacity: 0;
+            transform: scale(1.06);
+        }
+        .product-card:hover .product-img-secondary {
+            opacity: 1;
+            transform: scale(1.06);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-emerald-900 selection:text-white">
+
+    <!-- شاشة الترحيب الفاخرة (Luxury Preloader) -->
+    <div id="preloader" class="fixed inset-0 z-[100] bg-emerald-950 flex flex-col items-center justify-center transition-opacity duration-700">
+        <div class="relative flex flex-col items-center">
+            <div class="w-20 h-20 rounded-full border-2 border-gold-400/40 flex items-center justify-center mb-4 animate-pulse">
+                <svg class="w-10 h-10 text-gold-400" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L4.5 9.5L12 22L19.5 9.5L12 2ZM12 5.3L16.3 9.5L12 18.2L7.7 9.5L12 5.3Z"/>
+                </svg>
+            </div>
+            <h2 class="font-luxury text-4xl font-bold gold-shimmer tracking-wider">مزدانة</h2>
+            <p class="text-emerald-200/70 text-xs tracking-[0.3em] mt-2">MIZDANAH HIGH JEWELRY</p>
+            <div class="w-36 h-0.5 bg-emerald-900 rounded-full overflow-hidden mt-6">
+                <div id="preloaderBar" class="h-full bg-gold-400 w-0 transition-all duration-700"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- شريط الإعلانات العلوي المتبدل -->
+    <div class="bg-emerald-950 text-white text-xs sm:text-sm py-2.5 px-4 text-center border-b border-gold-500/20">
+        <div class="max-w-7xl mx-auto flex items-center justify-center gap-3">
+            <button onclick="cycleAnnouncement(-1)" aria-label="السابق" class="text-gold-400/70 hover:text-gold-400 px-1"><i class="fa-solid fa-chevron-right text-[10px]"></i></button>
+            <p id="announcementText" class="transition-opacity duration-300 font-medium">
+                <i class="fa-solid fa-sparkles text-gold-400 ml-1"></i>
+                شحن مجاني سريع للطلبات فوق <span class="font-bold text-gold-400">350 ر.س</span> | كود الخصم: <span class="bg-emerald-800 px-2 py-0.5 rounded text-gold-300 font-mono text-xs">MIZDANA10</span>
+            </p>
+            <button onclick="cycleAnnouncement(1)" aria-label="التالي" class="text-gold-400/70 hover:text-gold-400 px-1"><i class="fa-solid fa-chevron-left text-[10px]"></i></button>
+        </div>
+    </div>
+
+    <!-- القائمة العلوية (Header / Navbar) -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-emerald-900/10 shadow-xs transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- زر القائمة للجوال -->
+                <div class="flex items-center lg:hidden">
+                    <button id="mobileMenuBtn" aria-label="القائمة" class="p-2.5 rounded-xl text-emerald-950 hover:bg-emerald-50 transition">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- الشعار (Logo) -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-full bg-gradient-to-br from-emerald-900 to-emerald-950 border border-gold-400/40 flex items-center justify-center text-gold-400 shadow-md group-hover:scale-105 transition">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L4.5 9.5L12 22L19.5 9.5L12 2ZM12 5.3L16.3 9.5L12 18.2L7.7 9.5L12 5.3Z"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-luxury text-3xl font-bold text-emerald-950 tracking-wide leading-none">مزدانة</span>
+                        <span class="text-[10px] tracking-[0.22em] text-emerald-700 font-semibold mt-0.5">MIZDANAH JEWELRY</span>
+                    </div>
+                </a>
+
+                <!-- روابط التنقل (سطح المكتب) -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+                    <a href="#home" class="text-emerald-900 font-bold border-b-2 border-emerald-800 pb-1">الرئيسية</a>
+                    <a href="#signature" class="text-emerald-800 font-semibold hover:text-gold-600 transition flex items-center gap-1"><i class="fa-solid fa-crown text-gold-500 text-xs"></i> إصدارات الزمرد</a>
+                    <a href="#collection" onclick="filterByCategory('all')" class="hover:text-emerald-800 transition">التشكيلة</a>
+                    <a href="#collection" onclick="filterByCategory('sets')" class="hover:text-emerald-800 transition">الأطقم</a>
+                    <a href="#collection" onclick="filterByCategory('necklaces')" class="hover:text-emerald-800 transition">القلائد</a>
+                    <a href="#collection" onclick="filterByCategory('rings')" class="hover:text-emerald-800 transition">الخواتم</a>
+                    <a href="#about" class="hover:text-emerald-800 transition">عن مزدانة</a>
+                </nav>
+
+                <!-- أيقونات التفاعل (بحث، مفضلة، سلة) -->
+                <div class="flex items-center gap-1.5 sm:gap-3">
+                    <!-- زر البحث -->
+                    <button id="searchToggleBtn" aria-label="بحث" class="p-2.5 rounded-full text-emerald-950 hover:bg-emerald-50 transition">
+                        <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                    </button>
+
+                    <!-- زر المفضلة -->
+                    <button id="openWishlistBtn" aria-label="المفضلة" class="relative p-2.5 rounded-full text-emerald-950 hover:bg-emerald-50 transition">
+                        <i class="fa-regular fa-heart text-lg"></i>
+                        <span id="wishlistBadge" class="hidden absolute top-1 right-1 w-4 h-4 bg-gold-500 text-emerald-950 text-[10px] font-extrabold rounded-full flex items-center justify-center shadow-xs">0</span>
+                    </button>
+
+                    <!-- زر سلة التسوق -->
+                    <button id="openCartBtn" aria-label="سلة التسوق" class="relative flex items-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-white px-4 py-2.5 rounded-full shadow-md transition active:scale-95">
+                        <i class="fa-solid fa-bag-shopping text-base text-gold-400"></i>
+                        <span class="hidden sm:inline text-sm font-medium">الحقيبة</span>
+                        <span id="cartCountBadge" class="bg-white text-emerald-950 text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- شريط البحث المنسدل -->
+            <div id="searchBarContainer" class="hidden pb-4 animate-fade-in">
+                <div class="relative max-w-2xl mx-auto">
+                    <input type="text" id="searchInput" placeholder="ابحثي عن طقم زمرد، خاتم سوليتير، عقد لؤلؤ..." 
+                        class="w-full bg-ivory border border-emerald-900/20 rounded-full py-3 pr-12 pl-16 text-sm focus:outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20">
+                    <i class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 -translate-y-1/2 text-emerald-800"></i>
+                    <button id="clearSearchBtn" class="hidden absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-emerald-900 text-xs font-bold">مسح</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- قائمة الجوال المنسدلة -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-emerald-900/10 px-6 py-4 space-y-3 shadow-xl">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-2 text-emerald-950 font-bold">الرئيسية</a>
+            <a href="#signature" onclick="toggleMobileMenu()" class="block py-2 text-emerald-800 font-semibold"><i class="fa-solid fa-crown text-gold-500 ml-1"></i> إصدارات الزمرد المحدودة</a>
+            <a href="#collection" onclick="filterByCategory('all'); toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-emerald-800">التشكيلة الكاملة</a>
+            <a href="#collection" onclick="filterByCategory('sets'); toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-emerald-800">الأطقم الفاخرة</a>
+            <a href="#collection" onclick="filterByCategory('necklaces'); toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-emerald-800">القلائد</a>
+            <a href="#collection" onclick="filterByCategory('earrings'); toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-emerald-800">الأقراط</a>
+            <a href="#collection" onclick="filterByCategory('rings'); toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-emerald-800">الخواتم</a>
+            <a href="#collection" onclick="filterByCategory('bracelets'); toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-emerald-800">الأساور</a>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي السينمائي (Cinematic Hero Section) -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-b from-white via-ivory to-white">
+        <!-- هالات ضوئية زمردية وذهبية ناعمة -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-emerald-100/50 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-gold-300/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/3 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- المحتوى النصي -->
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-right order-2 lg:order-1">
+                    <div class="inline-flex items-center gap-2.5 bg-emerald-950 text-gold-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                        <span>مجموعة شتاء وربيع 2026 الحصرية</span>
+                    </div>
+                    
+                    <h1 class="font-luxury text-4xl sm:text-5xl lg:text-6xl font-bold text-emerald-950 leading-[1.2]">
+                        حين يلتقي سحر <span class="text-emerald-700 relative inline-block">الزمرد
+                            <svg class="w-full h-3 absolute -bottom-1 right-0 text-gold-500/70" viewBox="0 0 100 12" preserveAspectRatio="none">
+                                <path d="M0,10 Q50,0 100,10" stroke="currentColor" stroke-width="3" fill="none"/>
+                            </svg>
+                        </span>
+                        <br> بنقاء الأناقة الخالدة
+                    </h1>
+                    
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        في دار <strong class="text-emerald-950">مزدانة</strong>، نصوغ مجوهرات وإكسسوارات نسائية استثنائية من الفضة الاسترلينية 925 المطلية بالذهب عيار 18، مرصعة بأجود أحجار الزمرد والزركون لتتألقي بحضور ملكي لا يُنسى.
+                    </p>
+                    
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#collection" class="bg-emerald-900 hover:bg-emerald-800 text-white px-8 py-4 rounded-full font-bold text-sm sm:text-base shadow-xl shadow-emerald-900/20 transition transform hover:-translate-y-0.5 flex items-center gap-2.5">
+                            <span>تسوقي التشكيلة الآن</span>
+                            <i class="fa-solid fa-arrow-left text-gold-400"></i>
+                        </a>
+                        <a href="#signature" class="bg-white hover:bg-emerald-50 text-emerald-950 border border-emerald-900/20 px-7 py-4 rounded-full font-bold text-sm sm:text-base transition flex items-center gap-2">
+                            <i class="fa-solid fa-crown text-gold-500"></i>
+                            <span>إصدارات الزمرد</span>
+                        </a>
+                    </div>
+
+                    <!-- إحصائيات وشهادات الثقة -->
+                    <div class="grid grid-cols-3 gap-4 pt-7 border-t border-emerald-900/10 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-luxury text-2xl sm:text-3xl font-bold text-emerald-900">925</p>
+                            <p class="text-xs text-slate-500">فضة استرلينية نقية</p>
+                        </div>
+                        <div>
+                            <p class="font-luxury text-2xl sm:text-3xl font-bold text-emerald-900">18K</p>
+                            <p class="text-xs text-slate-500">طلاء ذهب مقاوم</p>
+                        </div>
+                        <div>
+                            <p class="font-luxury text-2xl sm:text-3xl font-bold text-emerald-900">سنتان</p>
+                            <p class="text-xs text-slate-500">ضمان ذهبي شامل</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الصورة التحريرية الفاخرة مع تأثير Parallax ناعم -->
+                <div class="lg:col-span-6 order-1 lg:order-2">
+                    <div id="heroParallaxCard" class="relative mx-auto max-w-lg lg:max-w-none transition-transform duration-200 ease-out">
+                        <div class="absolute -inset-4 bg-gradient-to-tr from-emerald-900 via-emerald-700 to-gold-500 rounded-[2.5rem] rotate-2 opacity-15"></div>
+                        <div class="relative rounded-[2.2rem] overflow-hidden shadow-2xl border-4 border-white aspect-[4/4.5] bg-emerald-950">
+                            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1100&q=85" 
+                                 alt="مجوهرات مزدانة الزمردية الفاخرة" 
+                                 onerror="this.src='https://placehold.co/800x900/064e3b/ffffff?text=Mizdanah+High+Jewelry'"
+                                 class="w-full h-full object-cover">
+                            
+                            <!-- بطاقة عائمة متحركة -->
+                            <div class="animate-float absolute bottom-5 right-5 left-5 sm:left-auto bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-emerald-900/10 flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-emerald-950 text-gold-400 flex items-center justify-center shrink-0 shadow-inner">
+                                    <i class="fa-solid fa-gem text-xl"></i>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-1.5">
+                                        <span class="text-[11px] bg-emerald-100 text-emerald-900 font-bold px-2 py-0.5 rounded-full">إصدار ملكي</span>
+                                        <span class="text-gold-500 text-xs"><i class="fa-solid fa-star"></i> 4.9</span>
+                                    </div>
+                                    <p class="font-luxury text-lg font-bold text-emerald-950 mt-0.5">طقم زمردة الشرق الملكي</p>
+                                    <p class="text-xs text-slate-500">يصل في علبة مخملية مع بطاقة إهداء</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تسوقي حسب الفئة (5 فئات بصرية) -->
+    <section class="bg-white border-y border-emerald-900/10 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="font-luxury text-2xl sm:text-3xl font-bold text-emerald-950">تسوقي حسب الفئة</h2>
+                <button onclick="filterByCategory('all'); scrollToCollection()" class="text-xs sm:text-sm font-bold text-emerald-800 hover:text-emerald-950 flex items-center gap-1">
+                    <span>عرض الكل</span>
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                <button onclick="filterByCategory('sets'); scrollToCollection()" class="group relative rounded-2xl overflow-hidden aspect-[4/3] text-right shadow-sm border border-emerald-900/10">
+                    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=500&q=80" alt="أطقم فاخرة" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/30 to-transparent"></div>
+                    <div class="absolute bottom-3 right-3 text-white">
+                        <span class="text-[10px] text-gold-300 font-bold">مختارات المناسبات</span>
+                        <h3 class="font-luxury text-xl font-bold">أطقم فاخرة</h3>
+                    </div>
+                </button>
+
+                <button onclick="filterByCategory('necklaces'); scrollToCollection()" class="group relative rounded-2xl overflow-hidden aspect-[4/3] text-right shadow-sm border border-emerald-900/10">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=500&q=80" alt="قلائد" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/30 to-transparent"></div>
+                    <div class="absolute bottom-3 right-3 text-white">
+                        <span class="text-[10px] text-gold-300 font-bold">تصاميم ملكية</span>
+                        <h3 class="font-luxury text-xl font-bold">القلائد</h3>
+                    </div>
+                </button>
+
+                <button onclick="filterByCategory('earrings'); scrollToCollection()" class="group relative rounded-2xl overflow-hidden aspect-[4/3] text-right shadow-sm border border-emerald-900/10">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=500&q=80" alt="أقراط" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/30 to-transparent"></div>
+                    <div class="absolute bottom-3 right-3 text-white">
+                        <span class="text-[10px] text-gold-300 font-bold">لمسة أنثوية</span>
+                        <h3 class="font-luxury text-xl font-bold">الأقراط</h3>
+                    </div>
+                </button>
+
+                <button onclick="filterByCategory('rings'); scrollToCollection()" class="group relative rounded-2xl overflow-hidden aspect-[4/3] text-right shadow-sm border border-emerald-900/10">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=500&q=80" alt="خواتم" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/30 to-transparent"></div>
+                    <div class="absolute bottom-3 right-3 text-white">
+                        <span class="text-[10px] text-gold-300 font-bold">أحجار زمردية</span>
+                        <h3 class="font-luxury text-xl font-bold">الخواتم</h3>
+                    </div>
+                </button>
+
+                <button onclick="filterByCategory('bracelets'); scrollToCollection()" class="col-span-2 sm:col-span-1 group relative rounded-2xl overflow-hidden aspect-[4/3] text-right shadow-sm border border-emerald-900/10">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=500&q=80" alt="أساور" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/30 to-transparent"></div>
+                    <div class="absolute bottom-3 right-3 text-white">
+                        <span class="text-[10px] text-gold-300 font-bold">نعومة وفخامة</span>
+                        <h3 class="font-luxury text-xl font-bold">الأساور</h3>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم خاص: إصدارات الزمرد المحدودة (Signature Emerald Collection) -->
+    <section id="signature" class="emerald-pattern text-white py-16 lg:py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-white/5 backdrop-blur-md border border-gold-400/20 rounded-[2.5rem] p-6 sm:p-10 lg:p-12 shadow-2xl">
+                
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden aspect-[4/4.2] border-2 border-gold-400/30 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85" 
+                             alt="طقم زمردة الأندلس المحدود"
+                             class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-gold-500 text-emerald-950 text-xs font-extrabold px-3.5 py-1 rounded-full shadow">
+                            إصدار محدود • 50 قطعة فقط
+                        </span>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-gold-400 text-xs sm:text-sm font-bold tracking-widest">
+                        <i class="fa-solid fa-crown"></i>
+                        <span>SIGNATURE EMERALD EDITION</span>
+                    </div>
+                    <h2 class="font-luxury text-3xl sm:text-5xl font-bold leading-tight">
+                        طقم <span class="gold-shimmer">جوهرة غرناطة</span> الملكي
+                    </h2>
+                    <p class="text-emerald-100/80 text-sm sm:text-base leading-relaxed">
+                        تحفة فنية تجمع بين عقد مرصع بحجر الزمرد الأخضر العميق وأقراط متناغمة، مصاغة يدوياً من الفضة الاسترلينية الخالصة عيار 925 ومطلية بطبقة مزدوجة من الذهب عيار 18. يأتي مع شهادة ضمان الأصالة وعلبة عرض مخملية فاخرة.
+                    </p>
+
+                    <div class="grid grid-cols-3 gap-4 py-4 border-y border-white/10 text-center sm:text-right">
+                        <div>
+                            <span class="text-xs text-emerald-200/60 block">المعدن الأساسي</span>
+                            <span class="font-bold text-sm text-gold-300">فضة استرليني 925</span>
+                        </div>
+                        <div>
+                            <span class="text-xs text-emerald-200/60 block">الأحجار</span>
+                            <span class="font-bold text-sm text-gold-300">زمرد و زركون AAA</span>
+                        </div>
+                        <div>
+                            <span class="text-xs text-emerald-200/60 block">السعر الحصري</span>
+                            <span class="font-extrabold text-lg text-white">540 ر.س <span class="text-xs text-emerald-300/60 line-through font-normal">680 ر.س</span></span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <button onclick="addToCart(9)" class="bg-gold-500 hover:bg-gold-400 text-emerald-950 px-8 py-4 rounded-full font-extrabold text-sm sm:text-base shadow-lg transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            <span>أضيفي الطقم لحقيبتكِ الآن</span>
+                        </button>
+                        <button onclick="openQuickView(9)" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-6 py-4 rounded-full font-bold text-sm transition">
+                            استعراض التفاصيل
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم عرض المنتجات (Product Showcase Grid) -->
+    <section id="collection" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- عنوان القسم وأدوات الفلترة -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div>
+                <span class="text-emerald-700 font-bold text-sm tracking-wider">مختارات مزدانة</span>
+                <h2 class="font-luxury text-3xl sm:text-4xl font-bold text-emerald-950 mt-1">التشكيلة الكاملة</h2>
+            </div>
+
+            <!-- أزرار التصفية + الترتيب -->
+            <div class="flex flex-wrap items-center gap-3">
+                <div id="categoryTabs" class="flex flex-wrap gap-2">
+                    <button data-cat="all" class="cat-btn active bg-emerald-900 text-white px-5 py-2.5 rounded-full text-sm font-medium transition shadow-sm">الكل (12)</button>
+                    <button data-cat="sets" class="cat-btn bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-medium transition">أطقم</button>
+                    <button data-cat="necklaces" class="cat-btn bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-medium transition">قلائد</button>
+                    <button data-cat="earrings" class="cat-btn bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-medium transition">أقراط</button>
+                    <button data-cat="rings" class="cat-btn bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-medium transition">خواتم</button>
+                    <button data-cat="bracelets" class="cat-btn bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-medium transition">أساور</button>
+                </div>
+
+                <select id="sortSelect" aria-label="ترتيب المنتجات" class="bg-white border border-slate-200 text-slate-700 text-sm rounded-full px-4 py-2.5 focus:outline-none focus:border-emerald-700">
+                    <option value="featured">الأكثر مبيعاً</option>
+                    <option value="price-asc">السعر: من الأقل للأعلى</option>
+                    <option value="price-desc">السعر: من الأعلى للأقل</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- شبكة المنتجات -->
+        <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+            <!-- يتم توليد البطاقات تلقائياً عبر JavaScript -->
+        </div>
+
+        <!-- رسالة في حال عدم وجود نتائج بحث -->
+        <div id="noResultsMsg" class="hidden text-center py-16 bg-white rounded-3xl border border-slate-100">
+            <i class="fa-solid fa-gem text-4xl text-emerald-800/40 mb-3"></i>
+            <h3 class="text-xl font-bold text-emerald-950">لم نجد قطعاً مطابقة لبحثكِ</h3>
+            <p class="text-slate-500 text-sm mt-1">جربي البحث بكلمة أخرى أو استعرضي جميع التشكيلة</p>
+            <button onclick="resetFilters()" class="mt-4 bg-emerald-900 text-white px-6 py-2.5 rounded-full text-sm font-medium">عرض كل المنتجات</button>
+        </div>
+    </section>
+
+    <!-- قسم ضمان الجودة ومميزات مزدانة -->
+    <section id="about" class="bg-ivory border-y border-emerald-900/10 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-emerald-700 text-sm font-bold tracking-widest">معايير الفخامة</span>
+                <h2 class="font-luxury text-3xl sm:text-5xl font-bold text-emerald-950 mt-2">تفاصيل صيغت بشغف لتدوم</h2>
+                <p class="text-slate-600 mt-4 text-sm sm:text-base leading-relaxed">
+                    نؤمن في مزدانة أن كل قطعة إكسسوار تحكي قصة، لذا نعتني بأدق التفاصيل بدءاً من نقاء الفضة الاسترلينية وحتى لحظة وصول العلبة المخملية إلى يديكِ.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white border border-emerald-900/10 p-7 rounded-3xl shadow-xs hover:shadow-md transition">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-950 text-gold-400 flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="font-luxury text-2xl font-bold text-emerald-950 mb-2">أحجار زمرد وزركون AAA</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">نستخدم أحجاراً عالية النقاء بقصّات هندسية دقيقة تعكس الضوء ببريق يحاكي الألماس والزمرد الطبيعي.</p>
+                </div>
+
+                <div class="bg-white border border-emerald-900/10 p-7 rounded-3xl shadow-xs hover:shadow-md transition">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-950 text-gold-400 flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-luxury text-2xl font-bold text-emerald-950 mb-2">طلاء ذهب 18K مقاوم</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">فضة استرلينية 925 مطلية بطبقة سميكة من الذهب عيار 18 مع ضمان ذهبي لمدة سنتين على ثبات اللون.</p>
+                </div>
+
+                <div class="bg-white border border-emerald-900/10 p-7 rounded-3xl shadow-xs hover:shadow-md transition">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-950 text-gold-400 flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h3 class="font-luxury text-2xl font-bold text-emerald-950 mb-2">تغليف إهداء ملكي</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">تصل كل قطعة في علبة مخملية زمردية فاخرة مع كيس إهداء وبطاقة إهداء مخصصة برسالتكِ مجاناً.</p>
+                </div>
+
+                <div class="bg-white border border-emerald-900/10 p-7 rounded-3xl shadow-xs hover:shadow-md transition">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-950 text-gold-400 flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="font-luxury text-2xl font-bold text-emerald-950 mb-2">شحن سريع وآمن</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">توصيل سريع لجميع مدن المملكة والخليج خلال 2-4 أيام عمل مع خيارات تقسيط ميسرة بدون فوائد.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم آراء العميلات (Testimonials) -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-xl mx-auto mb-14">
+                <span class="text-emerald-700 font-bold text-sm">تجارب عميلاتنا</span>
+                <h2 class="font-luxury text-3xl sm:text-4xl font-bold text-emerald-950 mt-1">كلمات نعتز بها</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-ivory p-7 rounded-3xl border border-emerald-900/10 shadow-xs">
+                    <div class="flex text-gold-500 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed mb-6">
+                        "طلبت طقم جوهرة غرناطة وخاتم تاج الزمرد لمناسبة زواج، اللمعة خيالية واللون الأخضر الزمردي ملكي بمعنى الكلمة! التغليف وبطاقة الإهداء لحالهم يفتحون النفس."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-emerald-900 text-gold-300 flex items-center justify-center font-bold text-sm">ن</div>
+                        <div>
+                            <p class="font-bold text-emerald-950 text-sm">نورة العتيبي</p>
+                            <p class="text-xs text-slate-400">الرياض • عميلة موثقة</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-ivory p-7 rounded-3xl border border-emerald-900/10 shadow-xs">
+                    <div class="flex text-gold-500 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed mb-6">
+                        "أهديت أختي سوار بريق الأندلس من مزدانة وانبهرت فيه، الجودة عالية جداً وما تغير لونه أبداً مع الاستخدام اليومي. أكيد مو آخر تعامل."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-emerald-900 text-gold-300 flex items-center justify-center font-bold text-sm">س</div>
+                        <div>
+                            <p class="font-bold text-emerald-950 text-sm">سارة القحطاني</p>
+                            <p class="text-xs text-slate-400">جدة • عميلة موثقة</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-ivory p-7 rounded-3xl border border-emerald-900/10 shadow-xs">
+                    <div class="flex text-gold-500 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 text-sm leading-relaxed mb-6">
+                        "تصاميم ناعمة وراقية تجمع بين الأصالة والحداثة. التوصيل وصلني للخبر خلال يومين فقط. شكراً مزدانة على هذا الذوق الرفيع."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-emerald-900 text-gold-300 flex items-center justify-center font-bold text-sm">ل</div>
+                        <div>
+                            <p class="font-bold text-emerald-950 text-sm">لمى الدوسري</p>
+                            <p class="text-xs text-slate-400">الخبر • عميلة موثقة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-emerald-950 text-white pt-16 pb-8 border-t border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- عن البراند -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-emerald-900 border border-gold-400/40 flex items-center justify-center text-gold-400">
+                            <i class="fa-solid fa-gem"></i>
+                        </div>
+                        <span class="font-luxury text-3xl font-bold text-white">مزدانة</span>
+                    </div>
+                    <p class="text-emerald-100/70 text-sm leading-relaxed">
+                        دار سعودية متخصصة في الإكسسوارات والمجوهرات النسائية الفاخرة، نستلهم تصاميمنا من سحر الزمرد وأناقة المرأة العربية.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="#" aria-label="انستقرام" class="w-10 h-10 rounded-full bg-white/10 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="سناب شات" class="w-10 h-10 rounded-full bg-white/10 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition"><i class="fa-brands fa-snapchat"></i></a>
+                        <a href="#" aria-label="تيك توك" class="w-10 h-10 rounded-full bg-white/10 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://wa.me/966500000000" target="_blank" aria-label="واتساب" class="w-10 h-10 rounded-full bg-white/10 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- روابط سريعة -->
+                <div>
+                    <h4 class="font-luxury text-xl font-bold text-gold-400 mb-4">الأقسام</h4>
+                    <ul class="space-y-2.5 text-sm text-emerald-100/80">
+                        <li><a href="#collection" onclick="filterByCategory('sets')" class="hover:text-white transition">الأطقم الفاخرة</a></li>
+                        <li><a href="#collection" onclick="filterByCategory('necklaces')" class="hover:text-white transition">القلائد والعقود</a></li>
+                        <li><a href="#collection" onclick="filterByCategory('earrings')" class="hover:text-white transition">الأقراط</a></li>
+                        <li><a href="#collection" onclick="filterByCategory('rings')" class="hover:text-white transition">الخواتم</a></li>
+                        <li><a href="#collection" onclick="filterByCategory('bracelets')" class="hover:text-white transition">الأساور</a></li>
+                    </ul>
+                </div>
+
+                <!-- خدمة العملاء -->
+                <div>
+                    <h4 class="font-luxury text-xl font-bold text-gold-400 mb-4">خدمة العملاء</h4>
+                    <ul class="space-y-2.5 text-sm text-emerald-100/80">
+                        <li><a href="#about" class="hover:text-white transition">سياسة الضمان الذهبي (سنتان)</a></li>
+                        <li><a href="#about" class="hover:text-white transition">الشحن والتوصيل السريع</a></li>
+                        <li><a href="#about" class="hover:text-white transition">الاستبدال والاسترجاع المرن</a></li>
+                        <li><a href="#about" class="hover:text-white transition">العناية بالمجوهرات</a></li>
+                    </ul>
+                </div>
+
+                <!-- النشرة البريدية -->
+                <div>
+                    <h4 class="font-luxury text-xl font-bold text-gold-400 mb-4">انضمي لعالم مزدانة</h4>
+                    <p class="text-sm text-emerald-100/75 mb-4">اشتركي ليصلكِ جديد التشكيلات الحصرية وعروض الأعضاء الخاصة.</p>
+                    <form id="newsletterForm" class="flex gap-2">
+                        <input type="email" required placeholder="بريدكِ الإلكتروني" class="w-full bg-white/10 border border-white/20 rounded-full px-4 py-2.5 text-sm text-white placeholder:text-emerald-200/50 focus:outline-none focus:border-gold-400">
+                        <button type="submit" class="bg-gold-500 hover:bg-gold-400 text-emerald-950 font-bold px-5 py-2.5 rounded-full text-sm transition shrink-0">اشتراك</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-100/60">
+                <p>© 2026 مزدانة للمجوهرات والإكسسوارات (Mizdanah). جميع الحقوق محفوظة.</p>
+                <div class="flex flex-wrap items-center gap-2.5 text-white/90">
+                    <span class="bg-white/10 px-2.5 py-1 rounded text-[11px] font-bold">مدى mada</span>
+                    <span class="bg-white/10 px-2.5 py-1 rounded text-[11px] font-bold"><i class="fa-brands fa-apple-pay text-base"></i></span>
+                    <span class="bg-white/10 px-2.5 py-1 rounded text-[11px] font-bold">VISA</span>
+                    <span class="bg-white/10 px-2.5 py-1 rounded text-[11px] font-bold text-emerald-300">تابي tabby</span>
+                    <span class="bg-white/10 px-2.5 py-1 rounded text-[11px] font-bold text-gold-300">تمارا tamara</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر واتساب عائم أنيق -->
+    <a href="https://wa.me/966500000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%B2%D8%AF%D8%A7%D9%86%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D9%88%D9%87%D8%B1%D8%A7%D8%AA" 
+       target="_blank" 
+       aria-label="تواصلي معنا عبر واتساب"
+       class="fixed bottom-6 left-6 z-40 group flex items-center gap-2.5 bg-emerald-900 hover:bg-emerald-800 text-white p-3.5 sm:px-5 sm:py-3.5 rounded-full shadow-2xl border border-gold-400/40 transition-all hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl text-gold-400"></i>
+        <span class="hidden sm:inline text-xs font-bold">خدمة العملاء</span>
+    </a>
+
+    <!-- ========================================== -->
+    <!-- القائمة الجانبية للمفضلة (Wishlist Drawer)   -->
+    <!-- ========================================== -->
+    <div id="wishlistOverlay" class="fixed inset-0 bg-emerald-950/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+    <aside id="wishlistDrawer" class="fixed top-0 left-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform -translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-6 border-b border-slate-100 flex items-center justify-between bg-ivory">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-heart text-rose-600 text-xl"></i>
+                <h3 class="font-luxury text-2xl font-bold text-emerald-950">قائمة المفضلة</h3>
+            </div>
+            <button id="closeWishlistBtn" class="w-9 h-9 rounded-full bg-white border border-slate-200 text-slate-600 hover:text-emerald-950 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div id="wishlistItemsContainer" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- عناصر المفضلة -->
+        </div>
+    </aside>
+
+    <!-- ========================================== -->
+    <!-- سلة التسوق الجانبية (Slide-Over Cart Drawer) -->
+    <!-- ========================================== -->
+    <div id="cartOverlay" class="fixed inset-0 bg-emerald-950/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+    <aside id="cartDrawer" class="fixed top-0 left-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform -translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- رأس السلة -->
+        <div class="p-5 border-b border-slate-100 flex items-center justify-between bg-ivory">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-bag-shopping text-emerald-900 text-xl"></i>
+                <h3 class="font-luxury text-2xl font-bold text-emerald-950">حقيبة التسوق</h3>
+            </div>
+            <button id="closeCartBtn" class="w-9 h-9 rounded-full bg-white border border-slate-200 text-slate-600 hover:text-emerald-950 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- شريط تقدم الشحن المجاني -->
+        <div id="freeShippingBarWrapper" class="bg-emerald-50/90 px-5 py-3 border-b border-emerald-900/10">
+            <p id="freeShippingText" class="text-xs font-semibold text-emerald-950 mb-1.5 text-center">
+                أضيفي منتجات بقيمة <span class="font-bold text-emerald-800">350 ر.س</span> للحصول على شحن مجاني!
+            </p>
+            <div class="w-full h-2 bg-emerald-200/70 rounded-full overflow-hidden">
+                <div id="freeShippingProgress" class="h-full bg-gradient-to-l from-emerald-800 to-gold-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- محتوى السلة -->
+        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-4">
+            <!-- يتم حقن عناصر السلة هنا -->
+        </div>
+
+        <!-- تذييل السلة والحساب -->
+        <div id="cartFooter" class="p-5 bg-ivory border-t border-slate-200 space-y-3.5">
+            <!-- خيار بطاقة الإهداء المجانية -->
+            <div class="bg-white border border-emerald-900/15 rounded-2xl p-3">
+                <label class="flex items-center justify-between cursor-pointer">
+                    <span class="flex items-center gap-2 text-xs font-bold text-emerald-950">
+                        <i class="fa-solid fa-gift text-gold-500"></i>
+                        <span>إضافة بطاقة إهداء مجانية مع رسالة مخصصة</span>
+                    </span>
+                    <input type="checkbox" id="giftCardToggle" class="accent-emerald-900 w-4 h-4 rounded">
+                </label>
+                <div id="giftMessageBox" class="hidden mt-2.5">
+                    <textarea id="giftMessageInput" rows="2" placeholder="اكتبي عبارة الإهداء التي ستُطبع على البطاقة الفاخرة..." class="w-full bg-ivory border border-slate-200 rounded-xl p-2 text-xs focus:outline-none focus:border-emerald-700"></textarea>
+                </div>
+            </div>
+
+            <!-- كود الخصم -->
+            <div class="flex gap-2">
+                <input type="text" id="promoInput" placeholder="كود الخصم (جربي: MIZDANA10)" class="flex-1 bg-white border border-slate-200 rounded-xl px-3.5 py-2 text-xs focus:outline-none focus:border-emerald-700">
+                <button id="applyPromoBtn" class="bg-emerald-900 hover:bg-emerald-800 text-white px-4 py-2 rounded-xl text-xs font-bold transition">تطبيق</button>
+            </div>
+            <p id="promoStatus" class="text-xs hidden"></p>
+
+            <!-- ملخص المبالغ -->
+            <div class="space-y-1 text-xs sm:text-sm">
+                <div class="flex justify-between text-slate-600">
+                    <span>المجموع الفرعي</span>
+                    <span id="cartSubtotal">0 ر.س</span>
+                </div>
+                <div id="discountRow" class="hidden flex justify-between text-emerald-700 font-medium">
+                    <span>الخصم (10%)</span>
+                    <span id="cartDiscount">- 0 ر.س</span>
+                </div>
+                <div class="flex justify-between text-slate-600">
+                    <span>الشحن</span>
+                    <span id="cartShipping" class="text-emerald-700 font-medium">مجاني</span>
+                </div>
+                <div class="flex justify-between text-base sm:text-lg font-extrabold text-emerald-950 pt-2 border-t border-slate-200">
+                    <span>الإجمالي الشامل</span>
+                    <span id="cartTotal">0 ر.س</span>
+                </div>
+            </div>
+
+            <button id="checkoutBtn" class="w-full bg-emerald-900 hover:bg-emerald-800 text-white py-3.5 rounded-full font-bold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2">
+                <span>إتمام الطلب الآن</span>
+                <i class="fa-solid fa-lock text-xs text-gold-400"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ========================================== -->
+    <!-- نافذة العرض السريع للمنتج (Quick View Modal) -->
+    <!-- ========================================== -->
+    <div id="quickViewModal" class="fixed inset-0 bg-emerald-950/75 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl relative animate-fade-in max-h-[92vh] overflow-y-auto">
+            <button onclick="closeQuickView()" class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-white/95 shadow-md text-slate-700 hover:text-emerald-950 flex items-center justify-center">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="quickViewContent" class="grid grid-cols-1 md:grid-cols-2">
+                <!-- تفاصيل المنتج -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- نافذة إتمام الطلب (Checkout Modal) -->
+    <!-- ========================================== -->
+    <div id="checkoutModal" class="fixed inset-0 bg-emerald-950/75 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative animate-fade-in max-h-[92vh] overflow-y-auto">
+            <button onclick="closeCheckoutModal()" class="absolute top-5 left-5 w-9 h-9 rounded-full bg-slate-100 text-slate-600 hover:text-emerald-950 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div id="checkoutFormWrapper">
+                <span class="text-emerald-700 text-xs font-bold">إتمام الشراء الآمن</span>
+                <h3 class="font-luxury text-3xl font-bold text-emerald-950 mb-5">بيانات التوصيل والدفع</h3>
+
+                <form id="orderForm" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">الاسم الكامل</label>
+                        <input type="text" id="customerNameInput" required placeholder="مثال: سارة محمد" class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">رقم الجوال</label>
+                            <input type="tel" required placeholder="05XXXXXXXX" class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">المدينة</label>
+                            <select id="customerCityInput" class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                                <option>الرياض</option>
+                                <option>جدة</option>
+                                <option>الدمام / الخبر</option>
+                                <option>مكة المكرمة</option>
+                                <option>المدينة المنورة</option>
+                                <option>أبها</option>
+                                <option>القصيم</option>
+                                <option>أخرى</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">العنوان التفصيلي</label>
+                        <input type="text" required placeholder="الحي، اسم الشارع، رقم المبنى" class="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                    </div>
+
+                    <!-- اختيار طريقة الدفع -->
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-2">طريقة الدفع المفضلة</label>
+                        <div class="grid grid-cols-2 gap-2.5 text-xs font-bold">
+                            <label class="cursor-pointer border border-emerald-900/20 rounded-xl p-3 flex items-center gap-2 has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-800">
+                                <input type="radio" name="paymentMethod" value="مدى / بطاقة ائتمانية" checked class="accent-emerald-900">
+                                <span>مدى / بطاقة ائتمانية</span>
+                            </label>
+                            <label class="cursor-pointer border border-emerald-900/20 rounded-xl p-3 flex items-center gap-2 has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-800">
+                                <input type="radio" name="paymentMethod" value="Apple Pay" class="accent-emerald-900">
+                                <span><i class="fa-brands fa-apple-pay text-base"></i> Apple Pay</span>
+                            </label>
+                            <label class="cursor-pointer border border-emerald-900/20 rounded-xl p-3 flex items-center gap-2 has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-800">
+                                <input type="radio" name="paymentMethod" value="تابي (4 دفعات)" class="accent-emerald-900">
+                                <span class="text-emerald-800">تابي (4 دفعات)</span>
+                            </label>
+                            <label class="cursor-pointer border border-emerald-900/20 rounded-xl p-3 flex items-center gap-2 has-[:checked]:bg-emerald-50 has-[:checked]:border-emerald-800">
+                                <input type="radio" name="paymentMethod" value="تمارا (قسّمها على 4)" class="accent-emerald-900">
+                                <span class="text-amber-700">تمارا (قسّمها)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="bg-emerald-950 text-white p-4 rounded-2xl flex items-center justify-between">
+                        <span class="text-sm font-medium text-emerald-100">المبلغ الإجمالي المستحق:</span>
+                        <span id="checkoutFinalAmount" class="text-xl font-extrabold text-gold-400">0 ر.س</span>
+                    </div>
+
+                    <button type="submit" class="w-full bg-emerald-900 hover:bg-emerald-800 text-white py-3.5 rounded-full font-bold shadow-lg transition">
+                        تأكيد الطلب وإصدار الفاتورة
+                    </button>
+                </form>
+            </div>
+
+            <!-- إيصال تأكيد الطلب الرسمي -->
+            <div id="orderSuccessWrapper" class="hidden text-center py-4 space-y-4">
+                <div class="w-20 h-20 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center mx-auto text-4xl shadow-inner">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h3 class="font-luxury text-3xl font-bold text-emerald-950">شكراً لثقتكِ بمزدانة!</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    تم اعتماد طلبكِ بنجاح. فريقنا يجهز قطعكِ الآن في علبة مزدانة المخملية.
+                </p>
+                
+                <!-- تفاصيل الإيصال -->
+                <div class="bg-ivory border border-emerald-900/15 rounded-2xl p-4 text-right space-y-2 text-xs">
+                    <div class="flex justify-between border-b border-slate-200 pb-2">
+                        <span class="text-slate-500">رقم الطلب الرسمي:</span>
+                        <span id="receiptOrderNumber" class="font-mono font-bold text-emerald-950">#MZD-2026-000</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-500">العميلة:</span>
+                        <span id="receiptCustomerName" class="font-bold text-slate-800">-</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-500">وجهة التوصيل:</span>
+                        <span id="receiptCity" class="font-bold text-slate-800">-</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-500">وسيلة الدفع:</span>
+                        <span id="receiptPayment" class="font-bold text-emerald-800">-</span>
+                    </div>
+                    <div id="receiptGiftRow" class="hidden pt-2 border-t border-slate-200 text-emerald-900">
+                        <span class="font-bold block"><i class="fa-solid fa-gift text-gold-500 ml-1"></i> رسالة الإهداء المرفقة:</span>
+                        <p id="receiptGiftText" class="italic text-slate-600 mt-0.5"></p>
+                    </div>
+                </div>
+
+                <button onclick="closeCheckoutModal()" class="w-full bg-emerald-900 hover:bg-emerald-800 text-white px-8 py-3.5 rounded-full text-sm font-bold transition">متابعة التسوق في مزدانة</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- إشعار Toast عائم -->
+    <div id="toastNotification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-emerald-950 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-gold-400/30 flex items-center gap-3 text-sm">
+        <i class="fa-solid fa-circle-check text-gold-400 text-lg"></i>
+        <span id="toastMessage">تمت الإضافة إلى الحقيبة</span>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- الكود البرمجي المتكامل (JavaScript)          -->
+    <!-- ========================================== -->
+    <script>
+        // شريط الإعلانات المتبدل
+        const announcements = [
+            '<i class="fa-solid fa-sparkles text-gold-400 ml-1"></i> شحن مجاني سريع للطلبات فوق <span class="font-bold text-gold-400">350 ر.س</span> | كود الخصم: <span class="bg-emerald-800 px-2 py-0.5 rounded text-gold-300 font-mono text-xs">MIZDANA10</span>',
+            '<i class="fa-solid fa-gift text-gold-400 ml-1"></i> تغليف هدايا مخملي فاخر مع بطاقة إهداء مخصصة <span class="font-bold text-gold-400">مجاناً</span> مع كل طلب',
+            '<i class="fa-solid fa-shield-halved text-gold-400 ml-1"></i> فضة استرلينية 925 مطلية بالذهب عيار 18 بضمان ذهبي لمدة <span class="font-bold text-gold-400">سنتين</span>'
+        ];
+        let currentAnnouncementIdx = 0;
+
+        function cycleAnnouncement(dir = 1) {
+            const el = document.getElementById('announcementText');
+            el.style.opacity = '0';
+            setTimeout(() => {
+                currentAnnouncementIdx = (currentAnnouncementIdx + dir + announcements.length) % announcements.length;
+                el.innerHTML = announcements[currentAnnouncementIdx];
+                el.style.opacity = '1';
+            }, 250);
+        }
+        setInterval(() => cycleAnnouncement(1), 5500);
+
+        // قاعدة بيانات المنتجات (12 قطعة فاخرة بصور عالية الدقة)
+        const products = [
+            {
+                id: 1,
+                name: "عقد زمردة النيل الملكي",
+                category: "necklaces",
+                categoryName: "قلائد",
+                price: 380,
+                oldPrice: 450,
+                badge: "الأكثر مبيعاً",
+                rating: 4.9,
+                reviews: 128,
+                material: "فضة استرليني 925 مطلية ذهب 18K",
+                sizes: ["40 سم", "45 سم (قابل للتعديل)"],
+                image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=85",
+                description: "عقد فاخر يتوسطه حجر زمردي أخضر بقصّة الإميرالد الكلاسيكية، محاط بهالة من أحجار الزركون البراقة وسلسلة مطلية بالذهب عيار 18."
+            },
+            {
+                id: 2,
+                name: "أقراط لؤلؤ وزمرد الشرق",
+                category: "earrings",
+                categoryName: "أقراط",
+                price: 245,
+                oldPrice: null,
+                badge: "جديد",
+                rating: 4.8,
+                reviews: 64,
+                material: "فضة استرليني 925 ولؤلؤ طبيعي مستزرع",
+                sizes: ["مقاس موحد"],
+                image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=800&q=85",
+                description: "أقراط متدلية تجمع بين نقاء اللؤلؤ الأبيض وبريق الأحجار الزمردية، خفيفة الوزن ومصممة لتمنحكِ إطلالة ساحرة في السهرات."
+            },
+            {
+                id: 3,
+                name: "خاتم تاج الزمرد الفاخر",
+                category: "rings",
+                categoryName: "خواتم",
+                price: 210,
+                oldPrice: 260,
+                badge: "خصم",
+                rating: 5.0,
+                reviews: 95,
+                material: "فضة 925 مطلية ذهب 18K + زركون AAA",
+                sizes: ["6", "7", "8", "مفتوح قابل للتعديل"],
+                image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=800&q=85",
+                description: "خاتم أنيق بتصميم التاج المرصع بحجر زمردي مركزي، مصاغ بدقة متناهية ليمنح يديكِ نعومة وفخامة استثنائية."
+            },
+            {
+                id: 4,
+                name: "سوار بريق الأندلس",
+                category: "bracelets",
+                categoryName: "أساور",
+                price: 290,
+                oldPrice: null,
+                badge: "الأكثر طلباً",
+                rating: 4.9,
+                reviews: 82,
+                material: "فضة استرليني 925 مطلية ذهب 18K",
+                sizes: ["17 سم", "19 سم"],
+                image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=85",
+                description: "سوار تنس رقيق مرصع بأحجار الزمرد والزركون الأبيض بالتناوب، مزود بقفل أمان محكم ولمعة تدوم طويلاً."
+            },
+            {
+                id: 5,
+                name: "قلادة قطرة الندى البيضاء",
+                category: "necklaces",
+                categoryName: "قلائد",
+                price: 275,
+                oldPrice: null,
+                badge: null,
+                rating: 4.7,
+                reviews: 49,
+                material: "فضة 925 مطلية ذهب أبيض وأصفر 18K",
+                sizes: ["42 سم"],
+                image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=85",
+                description: "قلادة ناعمة بتصميم دمعة مرصعة بالكريستال النقي مع لمسة ذهبية دافئة تناسب الإطلالات اليومية والمناسبات."
+            },
+            {
+                id: 6,
+                name: "خاتم سوليتير زمردي",
+                category: "rings",
+                categoryName: "خواتم",
+                price: 195,
+                oldPrice: null,
+                badge: "ناعم",
+                rating: 4.8,
+                reviews: 73,
+                material: "فضة استرليني 925 مطلية ذهب 18K",
+                sizes: ["6", "7", "8"],
+                image: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85",
+                description: "تصميم سوليتير عصري يبرز جمال الحجر الأخضر الزمردي ببساطة متناهية وفخامة لافتة."
+            },
+            {
+                id: 7,
+                name: "أقراط هالة الياسمين",
+                category: "earrings",
+                categoryName: "أقراط",
+                price: 220,
+                oldPrice: 270,
+                badge: null,
+                rating: 4.9,
+                reviews: 57,
+                material: "فضة استرليني 925 + زركون نقي",
+                sizes: ["مقاس موحد"],
+                image: "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=85",
+                description: "أقراط دائرية صغيرة مرصعة بفصوص الزركون البيضاء والزمرد الأخضر، مثالية للإهداء والاستخدام اليومي الراقي."
+            },
+            {
+                id: 8,
+                name: "سوار جديلة الذهب والزمرد",
+                category: "bracelets",
+                categoryName: "أساور",
+                price: 320,
+                oldPrice: null,
+                badge: "جديد",
+                rating: 4.8,
+                reviews: 41,
+                material: "فضة 925 مطلية ذهب 18K",
+                sizes: ["مقاس مرن"],
+                image: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=85",
+                description: "سوار صلب بتصميم مفتوح ينتهي بحجري زمرد متقابلين، يجمع بين القوة والنعومة في آنٍ واحد."
+            },
+            {
+                id: 9,
+                name: "طقم جوهرة غرناطة الملكي",
+                category: "sets",
+                categoryName: "أطقم فاخرة",
+                price: 540,
+                oldPrice: 680,
+                badge: "إصدار محدود",
+                rating: 5.0,
+                reviews: 112,
+                material: "فضة استرليني 925 طلاء مزدوج 18K",
+                sizes: ["طقم كامل (عقد + أقراط)"],
+                image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=85",
+                description: "طقم مناسبات متكامل يتألف من عقد وأقراط مرصعة بأحجار الزمرد الفاخرة، يصل في علبة مخملية كبيرة مع شهادة ضمان."
+            },
+            {
+                id: 10,
+                name: "طقم ليلة القمر والزمرد",
+                category: "sets",
+                categoryName: "أطقم فاخرة",
+                price: 490,
+                oldPrice: 560,
+                badge: "الأكثر إهداءً",
+                rating: 4.9,
+                reviews: 88,
+                material: "فضة استرليني 925 مطلية ذهب 18K",
+                sizes: ["طقم ثلاثي (قلادة + خاتم + أقراط)"],
+                image: "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=85",
+                description: "طقم ثلاثي ناعم يجمع القلادة والخاتم والأقراط بتصميم هندسي متناغم، الخيار الأول لهدايا التخرج والزواج."
+            },
+            {
+                id: 11,
+                name: "عقد شوكر اللؤلؤ الزمردي",
+                category: "necklaces",
+                categoryName: "قلائد",
+                price: 340,
+                oldPrice: null,
+                badge: "حصري",
+                rating: 4.9,
+                reviews: 53,
+                material: "لؤلؤ طبيعي وفضة 925 مطلية ذهب",
+                sizes: ["38 - 43 سم"],
+                image: "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=85",
+                description: "عقد شوكر كلاسيكي يجمع حبات اللؤلؤ الأبيض مع تعليقة زمردية مركزية لإطلالة ملكية تخطف الأنظار."
+            },
+            {
+                id: 12,
+                name: "خاتم توينز الزمرد والبياض",
+                category: "rings",
+                categoryName: "خواتم",
+                price: 235,
+                oldPrice: 280,
+                badge: "جديد",
+                rating: 4.8,
+                reviews: 37,
+                material: "فضة 925 مطلية ذهب 18K",
+                sizes: ["6", "7", "8", "9"],
+                image: "https://images.unsplash.com/photo-1589128777073-263566ae5e4d?auto=format&fit=crop&w=800&q=85",
+                imageAlt: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85",
+                description: "خاتم مزدوج بتصميم عصري يجمع بين حجر الزمرد الأخضر وحجر الزركون الأبيض في تناغم فريد."
+            }
+        ];
+
+        // استرجاع السلة والمفضلة من LocalStorage
+        let cart = JSON.parse(localStorage.getItem('mizdanah_cart')) || [];
+        let wishlist = JSON.parse(localStorage.getItem('mizdanah_wishlist')) || [];
+        let activeCategory = 'all';
+        let searchQuery = '';
+        let promoApplied = false;
+        let selectedQuickViewSize = '';
+
+        // حفظ البيانات في المتصفح
+        function saveState() {
+            localStorage.setItem('mizdanah_cart', JSON.stringify(cart));
+            localStorage.setItem('mizdanah_wishlist', JSON.stringify(wishlist));
+        }
+
+        // عناصر DOM
+        const productsGrid = document.getElementById('productsGrid');
+        const noResultsMsg = document.getElementById('noResultsMsg');
+        const cartDrawer = document.getElementById('cartDrawer');
+        const cartOverlay = document.getElementById('cartOverlay');
+        const cartItemsContainer = document.getElementById('cartItemsContainer');
+        const cartCountBadge = document.getElementById('cartCountBadge');
+        const wishlistBadge = document.getElementById('wishlistBadge');
+        const wishlistDrawer = document.getElementById('wishlistDrawer');
+        const wishlistOverlay = document.getElementById('wishlistOverlay');
+
+        // إخفاء شاشة التحميل الترحيبية بسلاسة
+        window.addEventListener('load', () => {
+            const bar = document.getElementById('preloaderBar');
+            const preloader = document.getElementById('preloader');
+            if (bar) bar.style.width = '100%';
+            setTimeout(() => {
+                if (preloader) {
+                    preloader.style.opacity = '0';
+                    setTimeout(() => preloader.remove(), 700);
+                }
+            }, 650);
+        });
+
+        // تأثير Parallax خفيف لصورة الهيرو
+        const heroSection = document.getElementById('home');
+        const heroCard = document.getElementById('heroParallaxCard');
+        if (heroSection && heroCard) {
+            heroSection.addEventListener('mousemove', (e) => {
+                if (window.innerWidth < 1024) return;
+                const x = (window.innerWidth / 2 - e.pageX) / 45;
+                const y = (window.innerHeight / 2 - e.pageY) / 45;
+                heroCard.style.transform = `translate(${x}px, ${y}px)`;
+            });
+            heroSection.addEventListener('mouseleave', () => {
+                heroCard.style.transform = 'translate(0px, 0px)';
+            });
+        }
+
+        // تهيئة العرض عند تحميل الصفحة
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            updateCartUI();
+            updateWishlistUI();
+        });
+
+        // عرض المنتجات حسب الفلتر والترتيب والبحث
+        function renderProducts() {
+            const sortValue = document.getElementById('sortSelect').value;
+
+            let filtered = products.filter(p => {
+                const matchesCat = activeCategory === 'all' || p.category === activeCategory;
+                const matchesSearch = p.name.includes(searchQuery) || p.description.includes(searchQuery) || p.categoryName.includes(searchQuery);
+                return matchesCat && matchesSearch;
+            });
+
+            if (sortValue === 'price-asc') {
+                filtered.sort((a, b) => a.price - b.price);
+            } else if (sortValue === 'price-desc') {
+                filtered.sort((a, b) => b.price - a.price);
+            }
+
+            if (filtered.length === 0) {
+                productsGrid.innerHTML = '';
+                noResultsMsg.classList.remove('hidden');
+                return;
+            }
+
+            noResultsMsg.classList.add('hidden');
+            productsGrid.innerHTML = filtered.map(product => {
+                const isWished = wishlist.includes(product.id);
+                return `
+                <div class="product-card group bg-white rounded-3xl border border-emerald-900/10 overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col">
+                    <!-- صورة المنتج مع صورة بديلة عند التحويم -->
+                    <div class="relative aspect-[4/4.3] overflow-hidden bg-emerald-50 cursor-pointer" onclick="openQuickView(${product.id})">
+                        <img src="${product.image}" 
+                             alt="${product.name}" 
+                             onerror="this.src='https://placehold.co/600x650/064e3b/ffffff?text=${encodeURIComponent(product.name)}'"
+                             class="product-img-primary absolute inset-0 w-full h-full object-cover transition-all duration-500">
+                        <img src="${product.imageAlt || product.image}" 
+                             alt="${product.name}" 
+                             onerror="this.src='https://placehold.co/600x650/064e3b/ffffff?text=${encodeURIComponent(product.name)}'"
+                             class="product-img-secondary absolute inset-0 w-full h-full object-cover opacity-0 transition-all duration-500">
+                        
+                        <!-- شارة المنتج -->
+                        ${product.badge ? `
+                            <span class="absolute top-3 right-3 z-10 bg-emerald-950/90 backdrop-blur-xs text-gold-300 text-xs font-bold px-3 py-1 rounded-full shadow">
+                                ${product.badge}
+                            </span>
+                        ` : ''}
+
+                        <!-- أزرار سريعة (مفضلة + معاينة) -->
+                        <div class="absolute top-3 left-3 z-10 flex flex-col gap-2" onclick="event.stopPropagation()">
+                            <button onclick="toggleWishlist(${product.id})" aria-label="إضافة للمفضلة" 
+                                class="w-9 h-9 rounded-full bg-white/95 backdrop-blur-xs shadow hover:scale-110 transition flex items-center justify-center ${isWished ? 'text-rose-600' : 'text-slate-600'}">
+                                <i class="${isWished ? 'fa-solid' : 'fa-regular'} fa-heart"></i>
+                            </button>
+                            <button onclick="openQuickView(${product.id})" aria-label="معاينة سريعة" 
+                                class="w-9 h-9 rounded-full bg-white/95 backdrop-blur-xs shadow hover:scale-110 transition flex items-center justify-center text-emerald-950">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- تفاصيل المنتج -->
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs text-emerald-700 font-semibold">${product.categoryName}</span>
+                                <span class="text-xs text-slate-500 flex items-center gap-1">
+                                    <i class="fa-solid fa-star text-gold-500 text-[11px]"></i>
+                                    <span>${product.rating}</span>
+                                </span>
+                            </div>
+                            <h3 onclick="openQuickView(${product.id})" class="font-luxury text-xl font-bold text-emerald-950 mt-1 cursor-pointer hover:text-emerald-700 transition">
+                                ${product.name}
+                            </h3>
+                            <p class="text-xs text-slate-500 line-clamp-2 mt-1.5 leading-relaxed">${product.description}</p>
+                        </div>
+
+                        <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between gap-2">
+                            <div>
+                                <span class="text-lg font-extrabold text-emerald-900">${product.price} ر.س</span>
+                                ${product.oldPrice ? `<span class="text-xs text-slate-400 line-through mr-1">${product.oldPrice} ر.س</span>` : ''}
+                            </div>
+                            <button onclick="addToCart(${product.id})" 
+                                class="bg-emerald-900 hover:bg-emerald-800 active:scale-95 text-white px-4 py-2.5 rounded-full text-xs font-bold transition flex items-center gap-1.5 shadow-sm">
+                                <i class="fa-solid fa-plus text-gold-400"></i>
+                                <span>أضيفي للحقيبة</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        // التصفية حسب القسم
+        function filterByCategory(category) {
+            activeCategory = category;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === category) {
+                    btn.className = 'cat-btn active bg-emerald-900 text-white px-5 py-2.5 rounded-full text-sm font-medium transition shadow-sm';
+                } else {
+                    btn.className = 'cat-btn bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200 px-5 py-2.5 rounded-full text-sm font-medium transition';
+                }
+            });
+            renderProducts();
+        }
+
+        document.querySelectorAll('.cat-btn').forEach(btn => {
+            btn.addEventListener('click', () => filterByCategory(btn.dataset.cat));
+        });
+
+        document.getElementById('sortSelect').addEventListener('change', renderProducts);
+
+        function scrollToCollection() {
+            document.getElementById('collection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function resetFilters() {
+            searchQuery = '';
+            document.getElementById('searchInput').value = '';
+            filterByCategory('all');
+        }
+
+        // البحث
+        const searchToggleBtn = document.getElementById('searchToggleBtn');
+        const searchBarContainer = document.getElementById('searchBarContainer');
+        const searchInput = document.getElementById('searchInput');
+        const clearSearchBtn = document.getElementById('clearSearchBtn');
+
+        searchToggleBtn.addEventListener('click', () => {
+            searchBarContainer.classList.toggle('hidden');
+            if (!searchBarContainer.classList.contains('hidden')) {
+                searchInput.focus();
+            }
+        });
+
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value.trim();
+            clearSearchBtn.classList.toggle('hidden', searchQuery === '');
+            renderProducts();
+        });
+
+        clearSearchBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            searchQuery = '';
+            clearSearchBtn.classList.add('hidden');
+            renderProducts();
+        });
+
+        // قائمة الجوال
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+        document.getElementById('mobileMenuBtn').addEventListener('click', toggleMobileMenu);
+
+        // ==========================================
+        // إدارة المفضلة (Wishlist Drawer + LocalStorage)
+        // ==========================================
+        function openWishlist() {
+            wishlistOverlay.classList.remove('hidden');
+            wishlistDrawer.classList.remove('-translate-x-full');
+        }
+        function closeWishlist() {
+            wishlistOverlay.classList.add('hidden');
+            wishlistDrawer.classList.add('-translate-x-full');
+        }
+
+        document.getElementById('openWishlistBtn').addEventListener('click', openWishlist);
+        document.getElementById('closeWishlistBtn').addEventListener('click', closeWishlist);
+        wishlistOverlay.addEventListener('click', closeWishlist);
+
+        function toggleWishlist(id) {
+            const idx = wishlist.indexOf(id);
+            if (idx === -1) {
+                wishlist.push(id);
+                showToast('تمت الإضافة إلى قائمة المفضلة ♥');
+            } else {
+                wishlist.splice(idx, 1);
+                showToast('تمت الإزالة من المفضلة');
+            }
+            saveState();
+            updateWishlistUI();
+            renderProducts();
+        }
+
+        function updateWishlistUI() {
+            wishlistBadge.textContent = wishlist.length;
+            wishlistBadge.classList.toggle('hidden', wishlist.length === 0);
+
+            const container = document.getElementById('wishlistItemsContainer');
+            if (wishlist.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <div class="w-20 h-20 rounded-full bg-rose-50 text-rose-400 flex items-center justify-center text-3xl mb-4">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <h4 class="font-luxury text-2xl font-bold text-emerald-950">قائمة المفضلة فارغة</h4>
+                        <p class="text-slate-500 text-sm mt-1 max-w-xs">احفظي قطعكِ المفضلة للعودة إليها واقتنائها في أي وقت.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const wishedProducts = products.filter(p => wishlist.includes(p.id));
+            container.innerHTML = wishedProducts.map(item => `
+                <div class="flex gap-4 bg-ivory p-3.5 rounded-2xl border border-emerald-900/10">
+                    <img src="${item.image}" alt="${item.name}" class="w-20 h-20 rounded-xl object-cover shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-emerald-950 text-sm">${item.name}</h4>
+                            <p class="text-emerald-800 font-bold text-sm mt-0.5">${item.price} ر.س</p>
+                        </div>
+                        <div class="flex items-center gap-2 mt-2">
+                            <button onclick="addToCart(${item.id}); closeWishlist();" class="bg-emerald-900 text-white px-3.5 py-1.5 rounded-full text-xs font-bold hover:bg-emerald-800 transition">
+                                نقل للحقيبة
+                            </button>
+                            <button onclick="toggleWishlist(${item.id})" class="text-xs text-rose-600 hover:underline px-2">إزالة</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ==========================================
+        // نافذة المعاينة السريعة المطورة (Quick View)
+        // ==========================================
+        function openQuickView(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+            selectedQuickViewSize = product.sizes[0];
+
+            document.getElementById('quickViewContent').innerHTML = `
+                <div class="aspect-square md:aspect-auto bg-emerald-50 relative">
+                    <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover">
+                    ${product.badge ? `<span class="absolute top-4 right-4 bg-emerald-950 text-gold-300 text-xs font-bold px-3 py-1 rounded-full">${product.badge}</span>` : ''}
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col justify-between space-y-5">
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <span class="bg-emerald-50 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">${product.categoryName}</span>
+                            <span class="text-xs font-bold text-slate-600 flex items-center gap-1">
+                                <i class="fa-solid fa-star text-gold-500"></i> ${product.rating} (${product.reviews} تقييم)
+                            </span>
+                        </div>
+
+                        <h3 class="font-luxury text-3xl font-bold text-emerald-950 mt-3">${product.name}</h3>
+                        
+                        <div class="flex items-center gap-3 mt-2">
+                            <span class="text-2xl font-extrabold text-emerald-900">${product.price} ر.س</span>
+                            ${product.oldPrice ? `<span class="text-sm text-slate-400 line-through">${product.oldPrice} ر.س</span>` : ''}
+                        </div>
+
+                        <p class="text-slate-600 text-sm leading-relaxed mt-3">${product.description}</p>
+
+                        <!-- تفاصيل الخامة والمقاس -->
+                        <div class="mt-4 bg-ivory p-3.5 rounded-2xl border border-emerald-900/10 space-y-2 text-xs">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">الخامة:</span>
+                                <span class="font-bold text-emerald-950">${product.material}</span>
+                            </div>
+                            <div class="pt-2 border-t border-slate-200/70">
+                                <span class="text-slate-500 block mb-1.5">المقاس المتاح:</span>
+                                <div class="flex flex-wrap gap-2">
+                                    ${product.sizes.map((size, i) => `
+                                        <button type="button" onclick="selectSize(this, '${size}')" 
+                                            class="size-chip px-3 py-1 rounded-full border text-xs font-bold transition ${i === 0 ? 'bg-emerald-900 text-white border-emerald-900' : 'bg-white text-slate-700 border-slate-200'}">
+                                            ${size}
+                                        </button>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="addToCart(${product.id}, selectedQuickViewSize); closeQuickView();" 
+                        class="w-full bg-emerald-900 hover:bg-emerald-800 text-white py-3.5 rounded-full font-bold shadow-lg transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-bag-shopping text-gold-400"></i>
+                        <span>أضيفي إلى حقيبة التسوق</span>
+                    </button>
+                </div>
+            `;
+
+            const modal = document.getElementById('quickViewModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function selectSize(btn, size) {
+            selectedQuickViewSize = size;
+            document.querySelectorAll('.size-chip').forEach(el => {
+                el.className = 'size-chip px-3 py-1 rounded-full border text-xs font-bold transition bg-white text-slate-700 border-slate-200';
+            });
+            btn.className = 'size-chip px-3 py-1 rounded-full border text-xs font-bold transition bg-emerald-900 text-white border-emerald-900';
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quickViewModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // ==========================================
+        // إدارة سلة التسوق (Cart + Free Shipping Progress)
+        // ==========================================
+        function openCart() {
+            cartOverlay.classList.remove('hidden');
+            cartDrawer.classList.remove('-translate-x-full');
+        }
+
+        function closeCart() {
+            cartOverlay.classList.add('hidden');
+            cartDrawer.classList.add('-translate-x-full');
+        }
+
+        document.getElementById('openCartBtn').addEventListener('click', openCart);
+        document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+        cartOverlay.addEventListener('click', closeCart);
+
+        // تفعيل خانة رسالة الإهداء
+        document.getElementById('giftCardToggle').addEventListener('change', (e) => {
+            document.getElementById('giftMessageBox').classList.toggle('hidden', !e.target.checked);
+        });
+
+        function addToCart(id, size = null) {
+            const product = products.find(p => p.id === id);
+            const chosenSize = size || product.sizes[0];
+            const existing = cart.find(item => item.id === id && item.chosenSize === chosenSize);
+
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1, chosenSize });
+            }
+
+            saveState();
+            updateCartUI();
+            showToast(`تمت إضافة "${product.name}" إلى الحقيبة`);
+        }
+
+        function updateQty(id, chosenSize, delta) {
+            const item = cart.find(i => i.id === id && i.chosenSize === chosenSize);
+            if (!item) return;
+
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => !(i.id === id && i.chosenSize === chosenSize));
+            }
+            saveState();
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            cartCountBadge.textContent = totalItems;
+
+            const cartFooter = document.getElementById('cartFooter');
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            // تحديث شريط تقدم الشحن المجاني (الحد 350 ر.س)
+            const freeShippingThreshold = 350;
+            const progressPercent = Math.min(100, (subtotal / freeShippingThreshold) * 100);
+            document.getElementById('freeShippingProgress').style.width = `${progressPercent}%`;
+            
+            const freeShippingText = document.getElementById('freeShippingText');
+            if (subtotal >= freeShippingThreshold) {
+                freeShippingText.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-700 ml-1"></i> تهانينا! حصلتِ على <span class="font-bold text-emerald-800">شحن مجاني سريع</span>`;
+            } else {
+                const remaining = freeShippingThreshold - subtotal;
+                freeShippingText.innerHTML = `أضيفي منتجات بقيمة <span class="font-bold text-emerald-800">${remaining} ر.س</span> للحصول على شحن مجاني!`;
+            }
+
+            if (cart.length === 0) {
+                cartFooter.classList.add('hidden');
+                cartItemsContainer.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <div class="w-20 h-20 rounded-full bg-emerald-50 text-emerald-800/40 flex items-center justify-center text-3xl mb-4">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <h4 class="font-luxury text-2xl font-bold text-emerald-950">حقيبتكِ فارغة</h4>
+                        <p class="text-slate-500 text-sm mt-1 max-w-xs">استكشفي تشكيلة مزدانة الزمردية واختاري ما يليق بأناقتكِ.</p>
+                        <button onclick="closeCart()" class="mt-6 bg-emerald-900 text-white px-6 py-2.5 rounded-full text-sm font-bold">تصفحي التشكيلة</button>
+                    </div>
+                `;
+                return;
+            }
+
+            cartFooter.classList.remove('hidden');
+            cartItemsContainer.innerHTML = cart.map(item => `
+                <div class="flex gap-3.5 bg-ivory p-3.5 rounded-2xl border border-emerald-900/10">
+                    <img src="${item.image}" alt="${item.name}" class="w-20 h-20 rounded-xl object-cover shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-emerald-950 text-sm">${item.name}</h4>
+                            <span class="text-[11px] text-slate-500 block">المقاس: ${item.chosenSize}</span>
+                            <p class="text-emerald-800 font-bold text-sm mt-0.5">${item.price} ر.س</p>
+                        </div>
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center bg-white border border-slate-200 rounded-full px-2 py-0.5">
+                                <button onclick="updateQty(${item.id}, '${item.chosenSize}', -1)" class="w-6 h-6 text-slate-600 hover:text-emerald-900 font-bold">-</button>
+                                <span class="px-2.5 text-xs font-bold">${item.qty}</span>
+                                <button onclick="updateQty(${item.id}, '${item.chosenSize}', 1)" class="w-6 h-6 text-slate-600 hover:text-emerald-900 font-bold">+</button>
+                            </div>
+                            <button onclick="updateQty(${item.id}, '${item.chosenSize}', -${item.qty})" class="text-xs text-rose-600 hover:underline">حذف</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // حساب المبالغ
+            const discount = promoApplied ? Math.round(subtotal * 0.10) : 0;
+            const afterDiscount = subtotal - discount;
+            const shipping = afterDiscount >= 350 ? 0 : 28;
+            const finalTotal = afterDiscount + shipping;
+
+            document.getElementById('cartSubtotal').textContent = `${subtotal} ر.س`;
+            
+            const discountRow = document.getElementById('discountRow');
+            if (promoApplied) {
+                discountRow.classList.remove('hidden');
+                document.getElementById('cartDiscount').textContent = `- ${discount} ر.س`;
+            } else {
+                discountRow.classList.add('hidden');
+            }
+
+            document.getElementById('cartShipping').textContent = shipping === 0 ? 'مجاني' : `${shipping} ر.س`;
+            document.getElementById('cartTotal').textContent = `${finalTotal} ر.س`;
+            document.getElementById('checkoutFinalAmount').textContent = `${finalTotal} ر.س`;
+        }
+
+        // كود الخصم
+        document.getElementById('applyPromoBtn').addEventListener('click', () => {
+            const code = document.getElementById('promoInput').value.trim().toUpperCase();
+            const status = document.getElementById('promoStatus');
+            status.classList.remove('hidden');
+
+            if (code === 'MIZDANA10') {
+                promoApplied = true;
+                status.textContent = '✓ تم تفعيل خصم 10% بنجاح!';
+                status.className = 'text-xs text-emerald-700 font-bold';
+                updateCartUI();
+            } else {
+                promoApplied = false;
+                status.textContent = 'كود الخصم غير صحيح، جربي MIZDANA10';
+                status.className = 'text-xs text-rose-600';
+                updateCartUI();
+            }
+        });
+
+        // إتمام الطلب (Checkout)
+        document.getElementById('checkoutBtn').addEventListener('click', () => {
+            closeCart();
+            document.getElementById('checkoutFormWrapper').classList.remove('hidden');
+            document.getElementById('orderSuccessWrapper').classList.add('hidden');
+            const modal = document.getElementById('checkoutModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        });
+
+        function closeCheckoutModal() {
+            const modal = document.getElementById('checkoutModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('orderForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // تعبئة بيانات الإيصال الرسمي
+            const randomOrderNum = Math.floor(100 + Math.random() * 900);
+            const customerName = document.getElementById('customerNameInput').value;
+            const customerCity = document.getElementById('customerCityInput').value;
+            const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+            const hasGift = document.getElementById('giftCardToggle').checked;
+            const giftMsg = document.getElementById('giftMessageInput').value.trim();
+
+            document.getElementById('receiptOrderNumber').textContent = `#MZD-2026-${randomOrderNum}`;
+            document.getElementById('receiptCustomerName').textContent = customerName;
+            document.getElementById('receiptCity').textContent = customerCity;
+            document.getElementById('receiptPayment').textContent = paymentMethod;
+
+            const receiptGiftRow = document.getElementById('receiptGiftRow');
+            if (hasGift && giftMsg) {
+                receiptGiftRow.classList.remove('hidden');
+                document.getElementById('receiptGiftText').textContent = `"${giftMsg}"`;
+            } else {
+                receiptGiftRow.classList.add('hidden');
+            }
+
+            document.getElementById('checkoutFormWrapper').classList.add('hidden');
+            document.getElementById('orderSuccessWrapper').classList.remove('hidden');
+            
+            cart = [];
+            promoApplied = false;
+            saveState();
+            updateCartUI();
+        });
+
+        // النشرة البريدية
+        document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            e.target.reset();
+            showToast('أهلاً بكِ في دار مزدانة! تم اشتراككِ بنجاح.');
+        });
+
+        // إشعار Toast
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
